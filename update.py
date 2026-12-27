@@ -17,12 +17,10 @@ KEEP_DAYS, MAX_NEWS, PER_SOURCE = 60, 14, 4
 S = requests.Session()
 S.headers["User-Agent"] = "AZRVHomeLocal/1.0 (+https://86326events.github.io/az-rv-home-local/)"
 
-# name, kind, address, must the headline mention veterans?
+# name, kind, address, must the headline match TOPIC?
 NEWS = [
     ("RV Travel", "rss", "https://www.rvtravel.com/feed/", True),
     ("RV Miles", "rss", "https://rvmiles.com/feed/", True),
-    ("RVBusiness", "rss", "https://rvbusiness.com/feed/", True),
-    ("Escapees", "rss", "https://www.escapees.com/feed/", True),
     ("Campendium", "rss", "https://www.campendium.com/blog/feed/", True),
     ("Signals AZ", "rss", "https://www.signalsaz.com/feed/", True),
     ("KNAU", "rss", "https://www.knau.org/knau-and-arizona-news.rss", True),
