@@ -1,10 +1,8 @@
 {
- "updated": "2026-12-27T02:27-07:00",
+ "updated": "2026-12-27T02:28-07:00",
  "sources": {
   "News: RV Travel (feed/)": "ok, 11 read, 7 matched",
   "News: RV Miles (feed/)": "ok, 10 read, 4 matched",
-  "News: RVBusiness (feed/)": "ok, 10 read, 6 matched",
-  "News: Escapees (feed/)": "failed: 404 Client Error: Not Found for url: https://www.escapees.com/feed",
   "News: Campendium (blog/feed/)": "ok, 10 read, 10 matched",
   "News: Signals AZ (feed/)": "ok, 10 read, 0 matched",
   "News: KNAU (knau-and-arizona-news.rss)": "ok, 10 read, 0 matched",
