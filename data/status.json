@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27T12:20-07:00",
+ "updated": "2026-12-27T18:51-07:00",
  "sources": {
   "News: RV Travel (feed/)": "ok, 11 read, 7 matched",
   "News: RV Miles (feed/)": "ok, 10 read, 4 matched",
   "News: Campendium (blog/feed/)": "ok, 10 read, 10 matched",
-  "News: Signals AZ (feed/)": "failed: HTTPSConnectionPool(host='www.signalsaz.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnecti",
+  "News: Signals AZ (feed/)": "ok, 10 read, 0 matched",
   "News: KNAU (knau-and-arizona-news.rss)": "ok, 10 read, 0 matched",
   "News: Cronkite News (feed/)": "ok, 15 read, 0 matched"
  }
