@@ -286,4 +286,5 @@ $('so').innerHTML=`<h3>That didn't send</h3><p>Please email this to <a href="mai
 
 /* ---- helps search engines read the events and answers ---- */
 const strip=h=>h.replace(/<[^>]+>/g,''),ld=document.createElement('script');ld.type='application/ld+json';ld.textContent=JSON.stringify({'@context':'https://schema.org','@graph':[{'@type':'WebSite',name:'AZ RV & Mobile Home Local',url:SITE},...up.filter(e=>!['Deadline','Reminder'].includes(e[4])).map(e=>({'@type':'Event',name:e[2],startDate:e[0],endDate:e[1],url:e[8],description:e[7],location:{'@type':'Place',name:e[6]||e[3],address:{'@type':'PostalAddress',addressLocality:e[3],addressRegion:'AZ',addressCountry:'US'}}})),{'@type':'FAQPage',mainEntity:HQ.map(q=>({'@type':'Question',name:q[0],acceptedAnswer:{'@type':'Answer',text:strip(q[1])}}))}]});document.head.append(ld);
-}</script></body></html>
+}</script><script src="season-theme.js" data-site="azrv" defer></script>
+</body></html>
